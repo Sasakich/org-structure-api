@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtualenv
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Environment
+.env
+
+# Pytest
+.pytest_cache/
+
+# Alembic
+*.db
